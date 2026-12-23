@@ -43,9 +43,9 @@ Next.js 14 App Router, 13 Prisma models, 26 API routes, NextAuth, Postgres, Azur
 
 React 18, TypeScript, and Supabase with realtime data, MapLibre maps over OpenStreetMap, geohash-based proximity, and anti-spoof location checks. Installable PWA, roughly 6,800 lines of application code, built end to end.
 
-### [TaskAsk](https://taskask.app) — internal request tracking, live product
+### [TaskAsk](https://taskask.app) — internal request tracking
 
-A ticketing product for small teams who need request tracking without a Jira implementation project. Django REST backend, React frontend, Azure Static Web Apps and App Service, Slack slash-command intake, public request links for people outside the organization, and a no-signup demo sandbox.
+A ticketing product for small teams who need request tracking without a Jira implementation project. Django REST backend, React frontend, Azure Static Web Apps and App Service, Slack slash-command intake, and public request links for people outside the organization.
 
 ---
 
